@@ -1,8 +1,12 @@
 ![estas loco mental (1)](https://github.com/ToastbrotJ/Pixelplace/blob/main/PixelPlace%20Wiki%20banner.png?raw=true)
 
-Welcome to **PixelPlace's** Wiki! Here you will find verified resources created by Moderators in PixelPlace.
-Remember that suggestions are always accepted!
+Welcome to the **official PixelPlace Wiki!** :) 
 
+Here you can find verified resources created and provided by the moderators
+
+Suggestions are always welcome!
+
+***
 Most visited articles:
 
 > * [MVP Rules](https://github.com/Owmince/pixelplace.io/wiki/1.-MVP-Rules)
