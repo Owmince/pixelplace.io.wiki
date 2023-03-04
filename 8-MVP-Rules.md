@@ -21,7 +21,7 @@ MVP is supposed to be a canvas where you come to have fun. If you are toxic to o
 - You are 100% responsible for what happens under your name/IP address.
 - Making a new account to apply for MVP after getting banned may increase your ban period.
 
-### Art Rules:
+### Art Rules
 
 - During an invasion, you are allowed to remove art smaller or equal to 10x10 in size, and no bigger. (Assuming you follow the rules below)
 - Art made on land you don't own can't cover more than roughly half of the country or be larger than 150x150. If it does, then the owner of the country is free to remove the art if they choose.
@@ -47,7 +47,7 @@ Art size:
 
 If you are unsure about any of the rules mentioned above, please send a ticket on discord or consult a moderator.
 
-### Definitions:
+### Definitions
 
 - Griefing is mostly associated with art (though in certain cases it can be messing up flags for the purpose of just messing them up), can be dotting at a large scale or dotting with many different colors, or just straight up removal/editing of art in a way that is against Art rules.
 - Dotting is when multiple pixels are placed in a random pattern.
