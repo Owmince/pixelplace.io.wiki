@@ -21,33 +21,41 @@ MVP is supposed to be a canvas where you come to have fun. If you are toxic to o
 - You are 100% responsible for what happens under your name/IP address.
 - Making a new account to apply for MVP after getting banned may increase your ban period.
 
-### Art Rules
+# MVP Art Rules
+
+- Full Country "Arts" Are not protected by Art Rules (Examples of Art Types: https://pixelplace.io/18929 This canvas is still W.I.P., art types are not on it yet.)
+
+## Invasion:
 
 - During an invasion, you are allowed to remove art smaller or equal to 10x10 in size, and no bigger. (Assuming you follow the rules below)
-- Art made on land you don't own can't cover more than roughly half of the country or be larger than 150x150. If it does, then the owner of the country is free to remove the art if they choose.
+- COMMON MISUNDERSTANDING WARNING! Faction art is a type of art, therefore you have to wait 10 minutes after an invasion to remove it.
+
+## Non-Invasion:
+
+- Art made on land you don't own can't cover more than roughly half of the country or be larger than 150x150. If it does then the owner of the country is free to remove the art if they choose.
 - If someone is making art on your land please start a conversation with them first and if no agreement can be made you are free to clear it from your land while the art is still being made.
 - Countryballs, railways/roads, amogus, enlarged arts as well as other easily repeatable images are not considered to be art. However, if the art is VERY good, an exception to this rule can be made by a mod.
 - If you want to remove art in your territory, you may refer to this chart. Art between:
-  - 10x10px - 25x25px can be removed after 1 day
-  - 25x25px - 50x50px can be removed after 2 days
-  - 50x50px - 70x70px can be removed after 4 days
-  - 70x70px+ can be removed after 1 week
-  For help with this rule, consult a mod and if you are not able to 100% guarantee its been there for the length of time required then ask a mod or wait that amount of time before removing it.
+    - 10x10px - 25x25px can be removed after 1 day
+    - 25x25px - 50x50px can be removed after 2 days
+    - 50x50px - 70x70px can be removed after 4 days
+    - 70x70px+ can be removed after 1 week
+- For help with this rule, consult a mod and if you are not able to 100% guarantee its been there for the length of time required then ask a mod or wait that amount of time before removing it.
+
 - Griefed art is not able to be altered for 48 hours after it initially being griefed. After that, it's clear that the original artist has no intents of repairing it and can be safely removed. If you are not able to 100% guarantee its been there for the length of time required then ask a mod or wait that amount of time before removing it.
+- Nazi related content, swastikas and NSFW under any form is strictly forbidden.
+- Arts related to a country/faction can be removed only 10 minutes after you take control the surrounded land(Overrules the Giant Art Rule). During an invasion it is forbidden to attack them. If you create a faction art in another country which is not owned by you, the owner can remove it any time.
 
-Arts related to a country/faction can be removed only 10 minutes after you take control the surrounded land(Overrules the Giant Art Rule). During an invasion it is forbidden to attack them. If you create a faction art in another country which is not owned by you, the owner can remove it any time.
+## Definitions:
 
-Art size:
+- Art size:
+    - Mini art (1x1 - 10x10)
+    - Regular art (10x10 - 25x25)
+    - Medium art (25x25 - 50x50)
+    - Large art (50x50 - 70x70)
+    - Giant art (>70x70)
 
-- Mini art (1x1 - 10x10)
-- Regular art (10x10 - 25x25)
-- Medium art (25x25 - 50x50)
-- Large art (50x50 - 70x70)
-- Giant art (>70x70)
-
-If you are unsure about any of the rules mentioned above, please send a ticket on discord or consult a moderator.
-
-### Definitions
+# Definitions
 
 - Griefing is mostly associated with art (though in certain cases it can be messing up flags for the purpose of just messing them up), can be dotting at a large scale or dotting with many different colors, or just straight up removal/editing of art in a way that is against Art rules.
 - Dotting is when multiple pixels are placed in a random pattern.
