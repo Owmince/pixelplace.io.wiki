@@ -25,12 +25,12 @@ MVP is supposed to be a canvas where you come to have fun. If you are toxic to o
 
 - Full Country "Arts" Are not protected by Art Rules (Examples of Art Types: https://pixelplace.io/18929 This canvas is still W.I.P., art types are not on it yet.)
 
-## Invasion:
+### Invasion
 
 - During an invasion, you are allowed to remove art smaller or equal to 10x10 in size, and no bigger. (Assuming you follow the rules below)
 - COMMON MISUNDERSTANDING WARNING! Faction art is a type of art, therefore you have to wait 10 minutes after an invasion to remove it.
 
-## Non-Invasion:
+### Non-Invasion
 
 - Art made on land you don't own can't cover more than roughly half of the country or be larger than 150x150. If it does then the owner of the country is free to remove the art if they choose.
 - If someone is making art on your land please start a conversation with them first and if no agreement can be made you are free to clear it from your land while the art is still being made.
@@ -46,7 +46,7 @@ MVP is supposed to be a canvas where you come to have fun. If you are toxic to o
 - Nazi related content, swastikas and NSFW under any form is strictly forbidden.
 - Arts related to a country/faction can be removed only 10 minutes after you take control the surrounded land(Overrules the Giant Art Rule). During an invasion it is forbidden to attack them. If you create a faction art in another country which is not owned by you, the owner can remove it any time.
 
-## Definitions:
+### Definitions
 
 - Art size:
     - Mini art (1x1 - 10x10)
