@@ -50,7 +50,7 @@ The oldest and most significant symbolic tradition of Alaska are the tanks, thei
 
 ## Parliament Building
 
-(image)
+![](https://github.com/ToastbrotJ/Pixelplace/blob/main/Alaska%20parliament%20building.png?raw=true)
 
 Since its introduction in August 2020, the parliament building exists in Alaska to represent the seat of government. The building, and with it the colors of the banners, is controlled by the country that controls the area beneath the entrance. The design, of which the original creator is unknown, was copied from China.
 
