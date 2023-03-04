@@ -46,16 +46,14 @@ MVP is supposed to be a canvas where you come to have fun. If you are toxic to o
 - Nazi related content, swastikas and NSFW under any form is strictly forbidden.
 - Arts related to a country/faction can be removed only 10 minutes after you take control the surrounded land(Overrules the Giant Art Rule). During an invasion it is forbidden to attack them. If you create a faction art in another country which is not owned by you, the owner can remove it any time.
 
-### Definitions
-
-- Art size:
+- ###Art size:
     - Mini art (1x1 - 10x10)
     - Regular art (10x10 - 25x25)
     - Medium art (25x25 - 50x50)
     - Large art (50x50 - 70x70)
     - Giant art (>70x70)
 
-# Definitions
+### Definitions
 
 - Griefing is mostly associated with art (though in certain cases it can be messing up flags for the purpose of just messing them up), can be dotting at a large scale or dotting with many different colors, or just straight up removal/editing of art in a way that is against Art rules.
 - Dotting is when multiple pixels are placed in a random pattern.
@@ -69,9 +67,32 @@ MVP is supposed to be a canvas where you come to have fun. If you are toxic to o
 
 If you see anyone not following these rules, go to Discord, create a ticket in #raise-a-ticket and report the person in the ticket. It would help a lot if you would put screenshots into the reason.
 
-For more information, check out:
+# MVP Ban Lengths
 
-- MVP Chat Rules
-- MVP Art Rules
-- MVP Ban Lengths
+### Canvas
+All Canvas offenses can lead to a permanent ban if repeated
+
+### Dotting (Defined under what Moderators see)
+- Minor: 1 week
+- Major: 1-3 weeks
+- Global: 1 month+
+
+### Skipdotting (Defined under dotting rule)
+3-5 days
+
+### Griefing
+1 week (Can be more depending on circumstance)
+
+### Line attacking/Extreme Lining
+1 Week
+
+### Sinking
+1 Week
+
+### Framing / Impersonation (Defined under circumstance)
+- Accidental: 1 week
+- Purposeful: 2 weeks
+
+### Botting
+1 Month minimum amount of time, Permanent ban off of MVP maximum, but it is usually a Permaban unless stated otherwise
 
